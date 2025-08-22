@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-hook-form": "^7.62.0",
+    "sass": "^1.90.0"
+  }
+}

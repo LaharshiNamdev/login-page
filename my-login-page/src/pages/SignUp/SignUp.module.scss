@@ -1,0 +1,115 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.signupContainer {
+  display: flex;
+  height: 100vh;
+}
+
+.leftPanel {
+  flex: 1;
+  background: linear-gradient(135deg, #831b64, #574b90);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem;  
+  text-align: center;
+}
+
+.leftPanel h2 {
+  font-size: 3rem;  
+  margin-bottom: 20px;  
+  font-weight: 700;  
+  line-height: 1.4;  
+}
+
+.leftPanel p {
+  font-size: 1.4rem;  
+  margin-bottom: 30px;  
+  line-height: 1.8;  
+  max-width: 75%;  
+}
+
+.rightPanel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.formCard {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.formCard h3 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0a66c2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.submitBtn:hover {
+  background-color: #004182;
+}
+
+.switchLink {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.forgotLink {
+  color: #6c63ff;
+  cursor: pointer;
+}
+
+.orDivider {
+  text-align: center;
+  margin: 16px 0;
+  font-weight: 500;
+  color: #0e0d0d;
+  position: relative;
+}
